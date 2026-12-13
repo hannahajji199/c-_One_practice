@@ -30,7 +30,13 @@ namespace student_Result_Calculator
                 MessageBox.Show("please enter a name");
                 return;
             }
-            
+
+                        // Check name does not contain digits
+            if (names.Any(char.IsDigit))
+            {
+                MessageBox.Show("Name cannot contain numbers");
+                return;
+            }
 
             // Check first letter is uppercase
             if (!char.IsUpper(names[0]))
@@ -38,13 +44,12 @@ namespace student_Result_Calculator
                 MessageBox.Show("First letter must be uppercase");
                 return;
             }
+          if (names.Length < 12)
+{
+    MessageBox.Show("fullname can't less 12 letters ");
+    return;
+}
 
-            // Check name does not contain digits
-            if (names.Any(char.IsDigit))
-            {
-                MessageBox.Show("Name cannot contain numbers");
-                return;
-            }
 
             try
             {
