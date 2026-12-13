@@ -1,0 +1,11 @@
+C:\Users\Pc\Documents\c#_Homework\student Result Calculator\student Result Calculator\bin\Debug\student Result Calculator.exe.config
+C:\Users\Pc\Documents\c#_Homework\student Result Calculator\student Result Calculator\bin\Debug\student Result Calculator.exe
+C:\Users\Pc\Documents\c#_Homework\student Result Calculator\student Result Calculator\bin\Debug\student Result Calculator.pdb
+C:\Users\Pc\Documents\c#_Homework\student Result Calculator\student Result Calculator\obj\Debug\student Result Calculator.csproj.AssemblyReference.cache
+C:\Users\Pc\Documents\c#_Homework\student Result Calculator\student Result Calculator\obj\Debug\student_Result_Calculator.Form1.resources
+C:\Users\Pc\Documents\c#_Homework\student Result Calculator\student Result Calculator\obj\Debug\student_Result_Calculator.Properties.Resources.resources
+C:\Users\Pc\Documents\c#_Homework\student Result Calculator\student Result Calculator\obj\Debug\student Result Calculator.csproj.GenerateResource.cache
+C:\Users\Pc\Documents\c#_Homework\student Result Calculator\student Result Calculator\obj\Debug\student Result Calculator.csproj.CoreCompileInputs.cache
+C:\Users\Pc\Documents\c#_Homework\student Result Calculator\student Result Calculator\obj\Debug\student Result Calculator.exe
+C:\Users\Pc\Documents\c#_Homework\student Result Calculator\student Result Calculator\obj\Debug\student Result Calculator.pdb
+C:\Users\Pc\Documents\c#_Homework\student Result Calculator\student Result Calculator\obj\Debug\student Result Calculator.exe.config
